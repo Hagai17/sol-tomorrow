@@ -1,0 +1,20 @@
+# Drafts — SOL Tomorrow (gate: 1-300 chars, 1-2 sentences)
+# Data anchor: SOL $66.93 at 09:40 UTC, 4 Dec 2026 (Finnhub/Binance).
+
+D1 (bounce, 61.8% Fib arithmetic):
+$69.30 at the 5 Dec 2026 close. SOL $66.93 at 09:40 UTC, down 29% in a month with daily RSI at 30, has twice defended $62.35; exhausted flushes retrace 61.8% of the $73.65 to $62.35 drop: $62.35 + $6.98 = $69.33. Wrong on a daily close below $62.35.
+
+D2 (bearish, structure + OI):
+$64.70 at the 5 Dec 2026 close. Three straight lower closes ($72.49, $70.55, $68.76), price below its 50-day average near $82 and Binance open interest shrinking into aggressive selling: rallies die at $71.50 and price grinds halfway back to the $62.35 floor. Wrong on a daily close above $71.70.
+
+D3 (bounce, mid-band retest):
+$71.20 tomorrow. SOL has defended $62.35 twice in two days with daily RSI washed out at 30 after a 29% month, so short covering carries it back to the $71.26 Bollinger mid-band it lost on 3 Dec. Wrong on a daily close below $62.35.
+
+D4 (range-midpoint drift):
+$69.05 tomorrow, the midpoint of the $64.45 to $73.65 seven-day range. With SOL pinned at its $67 pivot, daily RSI at 30 and no dated catalyst before the close, mean reversion to the range midpoint beats chasing either break. Wrong on a daily close below $62.35 or above $73.65.
+
+D5 (bearish, StanChart + trend):
+$63.90 tomorrow. Standard Chartered cut its end-2026 SOL target from $310 to $250 today, one more weight on a chart already below its 50- and 200-day averages with three straight lower closes; the path of least resistance is a retest of the $62.35 low. Wrong on a daily close above $71.40.
+
+D6 (bounce, 50% Fib, tighter):
+$68.00 at the 5 Dec 2026 close. SOL $66.93 at 09:40 UTC sits on its $67 pivot after twice defending $62.35 with daily RSI at 30; a washed-out flush retraces half the $73.65 to $62.35 drop: $62.35 + $5.65 = $68.00. Wrong on a daily close below $62.35.
